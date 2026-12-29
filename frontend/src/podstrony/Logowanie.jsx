@@ -1,4 +1,4 @@
-export default function Logowanie() {
+export default function Logowanie({ pokazRejestracje }) {
   function zaloguj(e) {
     e.preventDefault()
   }
@@ -25,9 +25,15 @@ export default function Logowanie() {
                 Zaloguj się
               </button>
             </form>
+
+            <p className="text-center mt-4 mb-0">
+              Nie masz konta? <a href="#" onClick={pokazRejestracje}>Zarejestruj się</a>
+            </p>
           </div>
         </div>
       </div>
     </div>
   )
 }
+
+
