@@ -1,12 +1,11 @@
 import { useState } from 'react'
-import TestPolaczenia from './podstrony/TestPolaczenia'
+import Logowanie from './podstrony/Logowanie'
 
 function App() {
 
-
   return (
     <>
-      <TestPolaczenia />
+    <Logowanie/>
     </>
   )
 }
